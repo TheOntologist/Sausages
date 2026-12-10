@@ -1338,6 +1338,15 @@
     
 
 
+    <!-- http://www.semanticweb.org/ontologies/sausage#Class139 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/sausage#Class139">
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Rose Water</rdfs:label>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/sausage#Class13"/>
+    </owl:Class>
+    
+
+
     <!-- http://www.semanticweb.org/ontologies/sausage#Class14 -->
 
     <owl:Class rdf:about="http://www.semanticweb.org/ontologies/sausage#Class14">
@@ -1366,6 +1375,79 @@
                     </owl:Restriction>
                 </owl:intersectionOf>
             </owl:Class>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/sausage#Class140 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/sausage#Class140">
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Soy Sauce</rdfs:label>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/sausage#Class13"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/sausage#Class141 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/sausage#Class141">
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Rice Wine</rdfs:label>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/sausage#Class13"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/sausage#Class142 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/sausage#Class142">
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lap Cheong (pork)</rdfs:label>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/sausage#Class1"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/sausage#ObjectProperty1"/>
+                <owl:someValuesFrom>
+                    <owl:Class>
+                        <owl:intersectionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/sausage#Class62"/>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/sausage#ObjectProperty2"/>
+                                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ontologies/sausage#Class23"/>
+                            </owl:Restriction>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/sausage#ObjectProperty6"/>
+                                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ontologies/sausage#Class108"/>
+                            </owl:Restriction>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/sausage#ObjectProperty6"/>
+                                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ontologies/sausage#Class139"/>
+                            </owl:Restriction>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/sausage#ObjectProperty6"/>
+                                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ontologies/sausage#Class140"/>
+                            </owl:Restriction>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/sausage#ObjectProperty6"/>
+                                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ontologies/sausage#Class141"/>
+                            </owl:Restriction>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/sausage#ObjectProperty6"/>
+                                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ontologies/sausage#Class4"/>
+                            </owl:Restriction>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/sausage#ObjectProperty6"/>
+                                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ontologies/sausage#Class41"/>
+                            </owl:Restriction>
+                        </owl:intersectionOf>
+                    </owl:Class>
+                </owl:someValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/sausage#ObjectProperty4"/>
+                <owl:hasValue rdf:resource="http://www.semanticweb.org/ontologies/sausage#Individual14"/>
+            </owl:Restriction>
         </rdfs:subClassOf>
     </owl:Class>
     
@@ -3615,6 +3697,15 @@
     
 
 
+    <!-- http://www.semanticweb.org/ontologies/sausage#Individual14 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/sausage#Individual14">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/sausage#Class49"/>
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">China</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
     <!-- http://www.semanticweb.org/ontologies/sausage#Individual2 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/sausage#Individual2">
@@ -3699,25 +3790,28 @@
     <rdf:Description>
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
         <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/sausage#Class59"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/sausage#Class60"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/sausage#Class61"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
             <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/sausage#Class103"/>
             <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/sausage#Class108"/>
             <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/sausage#Class109"/>
             <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/sausage#Class110"/>
             <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/sausage#Class123"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/sausage#Class139"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/sausage#Class140"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/sausage#Class141"/>
             <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/sausage#Class2"/>
             <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/sausage#Class40"/>
             <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/sausage#Class45"/>
             <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/sausage#Class50"/>
             <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/sausage#Class80"/>
             <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/sausage#Class81"/>
-        </owl:members>
-    </rdf:Description>
-    <rdf:Description>
-        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
-        <owl:members rdf:parseType="Collection">
-            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/sausage#Class59"/>
-            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/sausage#Class60"/>
-            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/sausage#Class61"/>
         </owl:members>
     </rdf:Description>
     <rdf:Description>
